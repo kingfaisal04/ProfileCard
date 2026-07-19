@@ -1,0 +1,5 @@
+{
+  "buildCommand": "cd gallery && npm install && npm run build",
+  "outputDirectory": "gallery/dist",
+  "framework": "vite"
+}
