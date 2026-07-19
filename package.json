@@ -1,0 +1,9 @@
+{
+  "name": "gallery-card-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix gallery run dev",
+    "build": "npm --prefix gallery run build",
+    "preview": "npm --prefix gallery run preview"
+  }
+}
